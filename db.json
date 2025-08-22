@@ -1,0 +1,139 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Introduction to React",
+      "body": "React makes it painless to create interactive UIs.",
+      "date": "2025-08-01",
+      "author": "Shyam Sutariya",
+      "thumbnail": "https://picsum.photos/200/120?random=1",
+      "content": "React is a JavaScript library for building user interfaces. It lets you compose complex UIs from small and isolated pieces of code called components..."
+    },
+    {
+      "id": 2,
+      "title": "Getting Started with Tailwind CSS",
+      "body": "Utility-first CSS framework for rapid UI development.",
+      "date": "2025-08-02",
+      "author": "John Doe",
+      "thumbnail": "https://picsum.photos/200/120?random=2",
+      "content": "Tailwind CSS is a highly customizable, low-level CSS framework. It gives you all of the building blocks you need to build bespoke designs..."
+    },
+    {
+      "id": 3,
+      "title": "Understanding JavaScript Closures",
+      "body": "Closures are one of the most powerful features of JavaScript.",
+      "date": "2025-08-03",
+      "author": "Jane Smith",
+      "thumbnail": "https://picsum.photos/200/120?random=3",
+      "content": "A closure is the combination of a function and the lexical environment within which that function was declared..."
+    },
+    {
+      "id": 4,
+      "title": "Next.js for Beginners",
+      "body": "Next.js makes React applications production ready.",
+      "date": "2025-08-04",
+      "author": "Mark Wilson",
+      "thumbnail": "https://picsum.photos/200/120?random=4",
+      "content": "Next.js is a React framework that enables functionality such as server-side rendering and generating static websites..."
+    },
+    {
+      "id": 5,
+      "title": "Demystifying CSS Grid",
+      "body": "CSS Grid Layout excels at dividing a page into major regions.",
+      "date": "2025-08-05",
+      "author": "Emily Davis",
+      "thumbnail": "https://picsum.photos/200/120?random=5",
+      "content": "CSS Grid is a two-dimensional layout system for the web. It lets you lay out content in rows and columns..."
+    },
+    {
+      "id": 6,
+      "title": "Mastering Flexbox",
+      "body": "Flexbox provides efficient ways to align and distribute space.",
+      "date": "2025-08-06",
+      "author": "Shyam Sutariya",
+      "thumbnail": "https://picsum.photos/200/120?random=6",
+      "content": "Flexbox is a layout mode in CSS3 designed to improve alignment, direction, and order of items inside a container..."
+    },
+    {
+      "id": 7,
+      "title": "Async/Await in JavaScript",
+      "body": "Async/Await makes asynchronous code look synchronous.",
+      "date": "2025-08-07",
+      "author": "John Doe",
+      "thumbnail": "https://picsum.photos/200/120?random=7",
+      "content": "The async function declaration defines an asynchronous function, which returns an AsyncFunction object..."
+    },
+    {
+      "id": 8,
+      "title": "State Management with Redux",
+      "body": "Redux helps you manage state in large applications.",
+      "date": "2025-08-08",
+      "author": "Jane Smith",
+      "thumbnail": "https://picsum.photos/200/120?random=8",
+      "content": "Redux is a predictable state container for JavaScript apps. It helps you write applications that behave consistently..."
+    },
+    {
+      "id": 9,
+      "title": "Exploring ES6 Features",
+      "body": "ECMAScript 6 introduced many new features to JavaScript.",
+      "date": "2025-08-09",
+      "author": "Mark Wilson",
+      "thumbnail": "https://picsum.photos/200/120?random=9",
+      "content": "ES6 brings new syntax and features such as arrow functions, classes, template literals, and destructuring..."
+    },
+    {
+      "id": 10,
+      "title": "Responsive Web Design Basics",
+      "body": "Learn how to make websites look good on all devices.",
+      "date": "2025-08-10",
+      "author": "Emily Davis",
+      "thumbnail": "https://picsum.photos/200/120?random=10",
+      "content": "Responsive web design is about creating web pages that look good on all devices. It uses flexible layouts and media queries..."
+    },
+    {
+      "id": 11,
+      "title": "Building Accessible Websites",
+      "body": "Accessibility ensures websites are usable by everyone.",
+      "date": "2025-08-11",
+      "author": "Shyam Sutariya",
+      "thumbnail": "https://picsum.photos/200/120?random=11",
+      "content": "Web accessibility means that websites, tools, and technologies are designed and developed so that people with disabilities can use them..."
+    },
+    {
+      "id": 12,
+      "title": "Bootstrap 5 Essentials",
+      "body": "Bootstrap helps build responsive sites quickly.",
+      "date": "2025-08-12",
+      "author": "John Doe",
+      "thumbnail": "https://picsum.photos/200/120?random=12",
+      "content": "Bootstrap 5 is the world’s most popular framework for building responsive, mobile-first sites..."
+    },
+    {
+      "id": 13,
+      "title": "Performance Optimization Tips",
+      "body": "Improve your website’s loading speed and performance.",
+      "date": "2025-08-13",
+      "author": "Jane Smith",
+      "thumbnail": "https://picsum.photos/200/120?random=13",
+      "content": "Optimizing performance helps create a smooth user experience. Techniques include image optimization, caching, and code splitting..."
+    },
+    {
+      "id": 14,
+      "title": "Working with REST APIs",
+      "body": "APIs allow different applications to communicate.",
+      "date": "2025-08-14",
+      "author": "Mark Wilson",
+      "thumbnail": "https://picsum.photos/200/120?random=14",
+      "content": "A REST API is an architectural style for an application program interface that uses HTTP requests to access and use data..."
+    },
+    {
+      "id": 15,
+      "title": "Intro to TypeScript",
+      "body": "TypeScript adds types to JavaScript for safer coding.",
+      "date": "2025-08-15",
+      "author": "Emily Davis",
+      "thumbnail": "https://picsum.photos/200/120?random=15",
+      "content": "TypeScript is a strongly typed programming language that builds on JavaScript, giving you better tooling at any scale..."
+    }
+  ]
+}
