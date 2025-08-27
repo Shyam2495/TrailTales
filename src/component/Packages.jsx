@@ -13,7 +13,7 @@ const Packages = () => {
         name: 'Bali Paradise Package',
         category: 'beach',
         image:
-          'https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?w=400',
+          'https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?w=800',
         price: 1299,
         originalPrice: 1599,
         duration: '7 Days / 6 Nights',
@@ -42,7 +42,7 @@ const Packages = () => {
         name: 'European Adventure',
         category: 'cultural',
         image:
-          'https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=400',
+          'https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=800',
         price: 2499,
         originalPrice: 2999,
         duration: '12 Days / 11 Nights',
@@ -72,7 +72,7 @@ const Packages = () => {
         name: 'Maldives Luxury Escape',
         category: 'luxury',
         image:
-          'https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=400',
+          'https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800',
         price: 3499,
         originalPrice: 3999,
         duration: '8 Days / 7 Nights',
@@ -101,7 +101,7 @@ const Packages = () => {
         name: 'Swiss Alps Explorer',
         category: 'adventure',
         image:
-          'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400',
+          'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800',
         price: 1899,
         originalPrice: 2299,
         duration: '10 Days / 9 Nights',
@@ -130,7 +130,7 @@ const Packages = () => {
         name: 'Tokyo & Kyoto Discovery',
         category: 'cultural',
         image:
-          'https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=400',
+          'https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800',
         price: 2199,
         originalPrice: 2599,
         duration: '9 Days / 8 Nights',
@@ -159,7 +159,7 @@ const Packages = () => {
         name: 'Peru Machu Picchu Trek',
         category: 'adventure',
         image:
-          'https://images.unsplash.com/photo-1587595431973-160d2d94add1?w=400',
+          'https://images.unsplash.com/photo-1526392060635-9d6019884377?w=800',
         price: 1699,
         originalPrice: 1999,
         duration: '11 Days / 10 Nights',
@@ -357,7 +357,7 @@ const Packages = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button className="btn-outline">Custom Package</button>
-            <button className="btn-secondary">Browse Destinations</button>
+            <button className="btn-outline">Browse Destinations</button>
           </div>
         </div>
       </section>

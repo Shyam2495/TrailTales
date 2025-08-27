@@ -67,7 +67,7 @@ const Destinations = () => {
         name: 'Machu Picchu, Peru',
         region: 'South America',
         image:
-          'https://images.unsplash.com/photo-1587595431973-160d2d94add1?w=400',
+          'https://images.unsplash.com/photo-1526392060635-9d6019884377?w=400',
         price: 999,
         duration: '9 Days',
         rating: 4.5,
@@ -330,7 +330,7 @@ const Destinations = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button className="btn-outline">Contact Expert</button>
-            <button className="btn-secondary">View Packages</button>
+            <button className="btn-outline">View Packages</button>
           </div>
         </div>
       </section>

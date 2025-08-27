@@ -6,7 +6,7 @@ import bannerImage from '../assets/banner-image.jpg';
 
 const HomePage = () => {
   const [destinations, setDestinations] = useState([]);
-  
+
   useEffect(() => {
     // Mock destinations data
     setDestinations([
@@ -49,31 +49,6 @@ const HomePage = () => {
     ]);
   }, []);
 
-  const settings = {
-    dots: true,
-    arrows: true,
-    infinite: true,
-    speed: 500,
-    slidesToShow: 3,
-    slidesToScroll: 1,
-    responsive: [
-      {
-        breakpoint: 1024,
-        settings: {
-          slidesToShow: 2,
-          slidesToScroll: 1,
-        },
-      },
-      {
-        breakpoint: 600,
-        settings: {
-          slidesToShow: 1,
-          slidesToScroll: 1,
-        },
-      },
-    ],
-  };
-
   const testimonials = [
     {
       id: 1,
@@ -115,9 +90,9 @@ const HomePage = () => {
                   <span className="text-trailtales-primary"> Adventure</span>
                 </h1>
                 <p className="text-body mb-10 max-w-3xl mx-auto">
-                  From pristine beaches to majestic mountains, from bustling cities
-                  to serene countryside, we bring you the most extraordinary
-                  destinations and unforgettable experiences.
+                  From pristine beaches to majestic mountains, from bustling
+                  cities to serene countryside, we bring you the most
+                  extraordinary destinations and unforgettable experiences.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <button className="btn-primary">Explore Destinations</button>
@@ -139,54 +114,48 @@ const HomePage = () => {
               world
             </p>
           </div>
-          
-          <div className="destinations-slider">
-            <Slider {...settings}>
-              {destinations.map((destination) => (
-                <div key={destination.id} className="px-4">
-                  <div className="bg-trailtales-dark rounded-xl overflow-hidden shadow-2xl card-hover">
-                    <div className="relative">
-                      <img
-                        src={destination.image}
-                        alt={destination.name}
-                        className="w-full h-64 object-cover"
-                      />
-                      <div className="absolute top-4 right-4 bg-trailtales-primary text-white px-3 py-1 rounded-full text-sm font-semibold">
-                        {destination.price}
-                      </div>
-                      <div className="absolute bottom-4 left-4 bg-trailtales-dark/90 text-white px-3 py-1 rounded-full text-sm">
-                        {destination.duration}
+
+          <div className="grid grid-cols-3 gap-8">
+            {destinations.map((destination) => (
+              <div key={destination.id} className="">
+                <div className="bg-trailtales-dark rounded-xl overflow-hidden shadow-2xl card-hover">
+                  <div className="relative">
+                    <img
+                      src={destination.image}
+                      alt={destination.name}
+                      className="w-full h-64 object-cover"
+                    />
+                    <div className="absolute top-4 right-4 bg-trailtales-primary text-white px-3 py-1 rounded-full text-sm font-semibold">
+                      {destination.price}
+                    </div>
+                    <div className="absolute bottom-4 left-4 bg-trailtales-dark/90 text-white px-3 py-1 rounded-full text-sm">
+                      {destination.duration}
+                    </div>
+                  </div>
+
+                  <div className="p-6">
+                    <div className="flex justify-between items-start mb-3">
+                      <h3 className="text-xl font-semibold text-white">
+                        {destination.name}
+                      </h3>
+                      <div className="flex items-center">
+                        <span className="text-trailtales-primary mr-1">★</span>
+                        <span className="text-sm text-gray-300">
+                          {destination.rating}
+                        </span>
                       </div>
                     </div>
-                    
-                    <div className="p-6">
-                      <div className="flex justify-between items-start mb-3">
-                        <h3 className="text-xl font-semibold text-white">
-                          {destination.name}
-                        </h3>
-                        <div className="flex items-center">
-                          <span className="text-trailtales-primary mr-1">
-                            ★
-                          </span>
-                          <span className="text-sm text-gray-300">
-                            {destination.rating}
-                          </span>
-                        </div>
-                      </div>
-                      
-                      <div className="space-y-3">
-                        <button className="btn-primary w-full">
-                          View Details
-                        </button>
-                        <button className="btn-secondary w-full">
-                          Book Now
-                        </button>
-                      </div>
+
+                    <div className="space-y-3">
+                      <button className="btn-primary w-full">
+                        View Details
+                      </button>
+                      <button className="btn-secondary w-full">Book Now</button>
                     </div>
                   </div>
                 </div>
-              ))}
-            </Slider>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -259,12 +228,12 @@ const HomePage = () => {
               Real experiences from real travelers around the world
             </p>
           </div>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {testimonials.map((testimonial) => (
               <div
                 key={testimonial.id}
-                className="bg-trailtales-dark p-8 rounded-xl text-center card-hover"
+                className="bg-trailtales-dark p-8 rounded-xl text-center card-hover hover:bg-black"
               >
                 <div className="flex justify-center mb-4">
                   {[...Array(testimonial.rating)].map((_, i) => (
@@ -298,7 +267,7 @@ const HomePage = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button className="btn-outline">Browse Packages</button>
-            <button className="btn-secondary">Contact Us</button>
+            <button className="btn-outline">Contact Us</button>
           </div>
         </div>
       </section>

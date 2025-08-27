@@ -17,7 +17,7 @@
 
 @layer components {
   .btn-primary {
-    @apply bg-trailtales-primary hover:bg-trailtales-accent text-white font-semibold py-3 px-6 rounded-lg transition-all duration-300 transform hover:scale-105;
+    @apply bg-trailtales-primary hover:bg-transparent border-2 border-trailtales-primary hover:text-trailtales-primary text-white font-semibold py-3 px-6 rounded-lg transition-all duration-300 transform;
   }
 
   .btn-secondary {

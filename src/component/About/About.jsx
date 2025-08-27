@@ -23,7 +23,7 @@ const About = () => {
         name: 'Sarah Johnson',
         position: 'Founder & CEO',
         image:
-          'https://images.unsplash.com/photo-1494790108755-2616b612b786?w=300',
+          'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400',
         bio: 'Former travel journalist with 15+ years exploring the world. Passionate about creating authentic travel experiences.',
         expertise: ['Luxury Travel', 'Cultural Tourism', 'Sustainable Tourism'],
       },
@@ -32,7 +32,7 @@ const About = () => {
         name: 'Michael Chen',
         position: 'Head of Operations',
         image:
-          'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300',
+          'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400',
         bio: 'Operations expert with deep knowledge of logistics and customer service. Ensures every trip runs smoothly.',
         expertise: ['Logistics', 'Customer Service', 'Quality Assurance'],
       },
@@ -41,7 +41,7 @@ const About = () => {
         name: 'Emma Davis',
         position: 'Travel Curator',
         image:
-          'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300',
+          'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400',
         bio: 'Travel enthusiast who has visited 60+ countries. Specializes in creating unique and off-the-beaten-path experiences.',
         expertise: [
           'Adventure Travel',
@@ -54,7 +54,7 @@ const About = () => {
         name: 'David Rodriguez',
         position: 'Customer Success Manager',
         image:
-          'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300',
+          'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400',
         bio: 'Dedicated to ensuring every traveler has an exceptional experience from booking to return.',
         expertise: [
           'Customer Relations',
@@ -64,31 +64,6 @@ const About = () => {
       },
     ]);
   }, []);
-
-  const sliderSettings = {
-    dots: true,
-    arrows: true,
-    infinite: true,
-    speed: 500,
-    slidesToShow: 3,
-    slidesToScroll: 1,
-    responsive: [
-      {
-        breakpoint: 1024,
-        settings: {
-          slidesToShow: 2,
-          slidesToScroll: 1,
-        },
-      },
-      {
-        breakpoint: 600,
-        settings: {
-          slidesToShow: 1,
-          slidesToScroll: 1,
-        },
-      },
-    ],
-  };
 
   const values = [
     {
@@ -271,46 +246,42 @@ const About = () => {
             </p>
           </div>
 
-          <div className="bg-trailtales-secondary p-8 rounded-xl border border-gray-700">
-            <Slider {...sliderSettings}>
-              {team.map((member) => (
-                <div key={member.id} className="px-4">
-                  <div className="bg-trailtales-dark rounded-xl border border-gray-700 overflow-hidden card-hover">
-                    <div className="member-image">
-                      <img
-                        src={member.image}
-                        alt={member.name}
-                        className="w-full h-64 object-cover"
-                      />
-                    </div>
-                    <div className="member-content p-6">
-                      <h3 className="text-xl font-semibold text-white mb-2">
-                        {member.name}
-                      </h3>
-                      <p className="text-trailtales-primary font-medium mb-3">
-                        {member.position}
-                      </p>
-                      <p className="text-gray-300 mb-4">{member.bio}</p>
-                      <div className="expertise">
-                        <h4 className="font-semibold mb-2 text-white">
-                          Expertise:
-                        </h4>
-                        <div className="flex flex-wrap gap-2">
-                          {member.expertise.map((skill, index) => (
-                            <span
-                              key={index}
-                              className="bg-trailtales-secondary text-trailtales-primary text-xs px-2 py-1 rounded-full border border-trailtales-primary/30"
-                            >
-                              {skill}
-                            </span>
-                          ))}
-                        </div>
+          <div className="bg-trailtales-secondary p-8 rounded-xl border border-gray-700 grid grid-cols-3 gap-6">
+            {team.map((member) => (
+              <div key={member.id} className="">
+                <div className="bg-trailtales-dark rounded-xl border border-gray-700 overflow-hidden card-hover">
+                  <div
+                    className="member-image w-full  bg-cover bg-top pt-[300px]"
+                    style={{ backgroundImage: `url(${member.image})` }}
+                    aria-label={member.name}
+                  />
+                  <div className="member-content p-6">
+                    <h3 className="text-xl font-semibold text-white mb-2">
+                      {member.name}
+                    </h3>
+                    <p className="text-trailtales-primary font-medium mb-3">
+                      {member.position}
+                    </p>
+                    <p className="text-gray-300 mb-4">{member.bio}</p>
+                    <div className="expertise">
+                      <h4 className="font-semibold mb-2 text-white">
+                        Expertise:
+                      </h4>
+                      <div className="flex flex-wrap gap-2">
+                        {member.expertise.map((skill, index) => (
+                          <span
+                            key={index}
+                            className="bg-trailtales-secondary text-trailtales-primary text-xs px-2 py-1 rounded-full border border-trailtales-primary/30"
+                          >
+                            {skill}
+                          </span>
+                        ))}
                       </div>
                     </div>
                   </div>
                 </div>
-              ))}
-            </Slider>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -357,7 +328,7 @@ const About = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button className="btn-outline">View Packages</button>
-            <button className="btn-secondary">Get in Touch</button>
+            <button className="btn-outline">Get in Touch</button>
           </div>
         </div>
       </section>

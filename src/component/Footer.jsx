@@ -38,20 +38,34 @@ const Footer = () => {
     ],
   };
 
-  const socialLinks = [
-    { name: 'Facebook', icon: '📘', href: 'https://facebook.com/trailtales' },
-    { name: 'Instagram', icon: '📷', href: 'https://instagram.com/trailtales' },
-    { name: 'Twitter', icon: '🐦', href: 'https://twitter.com/trailtales' },
-    { name: 'YouTube', icon: '📺', href: 'https://youtube.com/trailtales' },
-    {
-      name: 'LinkedIn',
-      icon: '💼',
-      href: 'https://linkedin.com/company/trailtales',
-    },
-  ];
-
   return (
     <footer className="bg-trailtales-dark text-white">
+      {/* Newsletter Section */}
+      <div className="py-8 bg-trailtales-secondary">
+        <div className="container-custom">
+          <div className="text-center">
+            <h3 className="text-xl font-semibold mb-4">
+              Stay Updated with Travel Deals
+            </h3>
+            <p className="text-gray-300 mb-6 max-w-2xl mx-auto">
+              Subscribe to our newsletter for exclusive offers, travel tips, and
+              destination inspiration
+            </p>
+            <div className="max-w-md mx-auto">
+              <div className="flex gap-2">
+                <input
+                  type="email"
+                  placeholder="Enter your email address"
+                  className="flex-1 px-4 py-3 rounded-lg bg-trailtales-dark text-white border border-gray-600 focus:border-trailtales-primary focus:outline-none"
+                />
+                <button className="px-6 py-3 bg-trailtales-primary hover:bg-trailtales-accent rounded-lg font-medium transition-colors duration-200">
+                  Subscribe
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
       {/* Main Footer Content */}
       <div className="py-16">
         <div className="container-custom">
@@ -163,33 +177,6 @@ const Footer = () => {
         </div>
       </div>
 
-      {/* Newsletter Section */}
-      <div className="py-8 bg-trailtales-secondary">
-        <div className="container-custom">
-          <div className="text-center">
-            <h3 className="text-xl font-semibold mb-4">
-              Stay Updated with Travel Deals
-            </h3>
-            <p className="text-gray-300 mb-6 max-w-2xl mx-auto">
-              Subscribe to our newsletter for exclusive offers, travel tips, and
-              destination inspiration
-            </p>
-            <div className="max-w-md mx-auto">
-              <div className="flex gap-2">
-                <input
-                  type="email"
-                  placeholder="Enter your email address"
-                  className="flex-1 px-4 py-3 rounded-lg bg-trailtales-dark text-white border border-gray-600 focus:border-trailtales-primary focus:outline-none"
-                />
-                <button className="px-6 py-3 bg-trailtales-primary hover:bg-trailtales-accent rounded-lg font-medium transition-colors duration-200">
-                  Subscribe
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
       {/* Bottom Footer */}
       <div className="py-6 bg-black">
         <div className="container-custom">
@@ -209,44 +196,6 @@ const Footer = () => {
               >
                 Privacy
               </Link>
-            </div>
-
-            <div className="flex gap-4">
-              {socialLinks.map((social, index) => (
-                <a
-                  key={index}
-                  href={social.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-2xl hover:text-trailtales-primary transition-colors duration-200"
-                  title={social.name}
-                >
-                  {social.icon}
-                </a>
-              ))}
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Contact Info */}
-      <div className="py-6 bg-trailtales-dark border-t border-gray-800">
-        <div className="container-custom">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
-            <div className="p-4">
-              <div className="text-2xl mb-2">📞</div>
-              <h5 className="font-semibold mb-1">24/7 Support</h5>
-              <p className="text-gray-400 text-sm">+1 (555) 123-4567</p>
-            </div>
-            <div className="p-4">
-              <div className="text-2xl mb-2">✉️</div>
-              <h5 className="font-semibold mb-1">Email Us</h5>
-              <p className="text-gray-400 text-sm">info@trailtales.com</p>
-            </div>
-            <div className="p-4">
-              <div className="text-2xl mb-2">🌍</div>
-              <h5 className="font-semibold mb-1">Global Offices</h5>
-              <p className="text-gray-400 text-sm">Worldwide Presence</p>
             </div>
           </div>
         </div>

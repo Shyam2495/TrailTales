@@ -5,7 +5,7 @@ const Contact = () => {
   const [form] = Form.useForm();
   const [loading, setLoading] = useState(false);
 
-  const onFinish = async (values) => {
+  const onFinish = async () => {
     setLoading(true);
     try {
       // Simulate API call
@@ -15,6 +15,7 @@ const Contact = () => {
       );
       form.resetFields();
     } catch (error) {
+      console.error('Contact form error:', error);
       message.error('Something went wrong. Please try again.');
     } finally {
       setLoading(false);
