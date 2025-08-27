@@ -4,29 +4,34 @@ import {
   Route,
   BrowserRouter,
 } from 'react-router-dom';
-import './App.css';
 import Header from './component/Header.jsx';
-import BlogDetail from './component/BlogDetail.jsx';
-import BlogPost from './component/BlogPost.jsx';
+import Destinations from './component/Destinations.jsx';
+import Packages from './component/Packages.jsx';
 import About from './component/About/About.jsx';
-import Career from './component/Career.jsx';
+import Contact from './component/Contact.jsx';
 import HomePage from './component/HomePage.jsx';
 import Footer from './component/Footer.jsx';
+import ScrollToTop from './components/ScrollToTop.jsx';
+
 function App() {
   return (
-    <>
-      <BrowserRouter>
+    <Router>
+      <div className="App">
+        {/* This component ensures scroll to top on route changes */}
+        <ScrollToTop />
         <Header />
-        <Routes>
-          <Route index element={<HomePage />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/career" element={<Career />} />
-          <Route path="/blog" element={<BlogPost />} />
-          <Route path="/blog/:id" element={<BlogDetail />} />
-        </Routes>
+        <main>
+          <Routes>
+            <Route index element={<HomePage />} />
+            <Route path="/destinations" element={<Destinations />} />
+            <Route path="/packages" element={<Packages />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/contact" element={<Contact />} />
+          </Routes>
+        </main>
         <Footer />
-      </BrowserRouter>
-    </>
+      </div>
+    </Router>
   );
 }
 

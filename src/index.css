@@ -1,74 +1,128 @@
-:root {
-  font-family: 'Noto Sans', sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
-
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
-}
-a:hover {
-  color: #535bf2;
-}
-
-body {
-  margin: 0;
-  font-family: 'Noto Sans', sans-serif;
-}
-* {
-  box-sizing: border-box;
-}
-.container {
-  max-width: 1200px;
-  margin: 0 auto;
-}
-
-h1 {
-  margin: 0 0 30px 0;
-  font-weight: 900;
-  font-size: 34px;
-  line-height: 1.4;
-}
-
-button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
-  cursor: pointer;
-  transition: border-color 0.25s;
-}
-button:hover {
-  border-color: #646cff;
-}
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
-}
-
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
+@layer base {
+  html {
+    scroll-behavior: smooth;
   }
-  a:hover {
-    color: #747bff;
+
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: #0f0f0f;
+    color: #ffffff;
   }
-  button {
-    background-color: #f9f9f9;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-trailtales-primary hover:bg-trailtales-accent text-white font-semibold py-3 px-6 rounded-lg transition-all duration-300 transform hover:scale-105;
+  }
+
+  .btn-secondary {
+    @apply bg-transparent border-2 border-trailtales-primary text-trailtales-primary hover:bg-trailtales-primary hover:text-white font-semibold py-3 px-6 rounded-lg transition-all duration-300;
+  }
+
+  .btn-outline {
+    @apply bg-transparent border-2 border-white text-white hover:bg-white hover:text-trailtales-secondary font-semibold py-3 px-6 rounded-lg transition-all duration-300;
+  }
+
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .heading-primary {
+    @apply text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight;
+  }
+
+  .heading-secondary {
+    @apply text-3xl md:text-4xl font-bold text-white leading-tight;
+  }
+
+  .text-body {
+    @apply text-lg text-gray-300 leading-relaxed;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:transform hover:scale-105 hover:shadow-2xl;
+  }
+}
+
+/* Custom Ant Design Styles for TrailTales Theme */
+.ant-tabs .ant-tabs-tab {
+  color: #9ca3af !important;
+  font-weight: 500;
+}
+
+.ant-tabs .ant-tabs-tab:hover {
+  color: #ffffff !important;
+}
+
+.ant-tabs .ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: #ff6b35 !important;
+  font-weight: 600;
+}
+
+.ant-tabs .ant-tabs-ink-bar {
+  background: #ff6b35 !important;
+}
+
+.ant-tabs .ant-tabs-nav::before {
+  border-bottom: 1px solid #374151 !important;
+}
+
+/* Ant Design form overrides: white labels, stable input backgrounds */
+.ant-form-item-label > label {
+  color: #ffffff !important;
+}
+
+.ant-input,
+.ant-input:hover,
+.ant-input:focus,
+.ant-input-status-error,
+.ant-input-status-error:hover,
+.ant-input-affix-wrapper,
+.ant-input-affix-wrapper:hover,
+.ant-input-affix-wrapper-focused,
+.ant-input-textarea > textarea,
+.ant-input-textarea > textarea:hover,
+.ant-input-textarea > textarea:focus {
+  background-color: #0f0f0f !important; /* trailtales-dark */
+  color: #ffffff;
+  box-shadow: none !important;
+}
+
+.ant-input::placeholder,
+.ant-input-textarea > textarea::placeholder {
+  color: #9ca3af;
+}
+
+/* Custom scrollbar for better dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ff6b35;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff8c42;
+}
+
+/* Fallback for browsers that don't support smooth scrolling */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }
